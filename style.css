@@ -1,0 +1,1928 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+:root{
+
+    --primary:#2563eb;
+    --secondary:#7c3aed;
+    --text:#111827;
+    --bg:#ffffff;
+    --card:#f8fafc;
+    --shadow:0 10px 30px rgba(0,0,0,0.1);
+
+}
+
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    transition:.4s;
+
+}
+
+
+body.dark{
+
+    --text:#ffffff;
+    --bg:#0f172a;
+    --card:#1e293b;
+
+}
+
+
+/* =========================
+   LOADER
+========================= */
+
+.loader{
+
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100vh;
+    background:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+
+}
+
+
+.spinner{
+
+    width:60px;
+    height:60px;
+    border:6px solid #ddd;
+    border-top-color:var(--primary);
+    border-radius:50%;
+    animation:spin 1s linear infinite;
+
+}
+
+
+@keyframes spin{
+
+    to{
+        transform:rotate(360deg);
+    }
+
+}
+
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+header{
+
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+
+}
+
+
+.navbar{
+
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+
+}
+
+
+.logo{
+
+    font-size:28px;
+    font-weight:700;
+    color:var(--primary);
+
+}
+
+
+.logo i{
+
+    margin-right:8px;
+
+}
+
+
+.nav-links{
+
+    display:flex;
+    list-style:none;
+    gap:30px;
+
+}
+
+
+.nav-links a{
+
+    text-decoration:none;
+    color:var(--text);
+    font-weight:500;
+    transition:.3s;
+
+}
+
+
+.nav-links a:hover{
+
+    color:var(--primary);
+
+}
+
+
+
+.nav-right{
+
+    display:flex;
+    align-items:center;
+    gap:20px;
+
+}
+
+
+#themeBtn,
+.menu-btn{
+
+    width:40px;
+    height:40px;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+    font-size:18px;
+    background:var(--card);
+    color:var(--text);
+
+}
+
+
+.menu-btn{
+
+    display:none;
+    text-align:center;
+    padding-top:10px;
+
+}
+
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero{
+
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    width:90%;
+    margin:auto;
+    padding-top:100px;
+    gap:50px;
+
+}
+
+
+
+.hero-text{
+
+    flex:1;
+
+}
+
+
+.hero-text h3{
+
+    font-size:25px;
+
+}
+
+
+
+.hero-text h1{
+
+    font-size:70px;
+    color:var(--primary);
+
+}
+
+
+
+.hero-text h2{
+
+    font-size:35px;
+
+}
+
+
+#typing{
+
+    color:var(--secondary);
+
+}
+
+
+
+.hero-text p{
+
+    margin:20px 0;
+    font-size:18px;
+    line-height:1.7;
+
+}
+
+
+
+.btn{
+
+    padding:14px 35px;
+    border:none;
+    border-radius:30px;
+    background:linear-gradient(
+        45deg,
+        var(--primary),
+        var(--secondary)
+    );
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+
+.btn:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+
+
+.hero-image{
+
+    flex:1;
+    text-align:center;
+
+}
+
+
+
+.hero-image img{
+
+    width:90%;
+    max-width:500px;
+    border-radius:30px;
+    box-shadow:var(--shadow);
+
+}
+
+
+/* =========================
+   SECTION COMMON
+========================= */
+
+
+section{
+
+    padding:80px 5%;
+
+}
+
+
+
+.section-title{
+
+    text-align:center;
+    font-size:40px;
+    margin-bottom:30px;
+    color:var(--primary);
+
+}
+
+
+.center{
+
+    text-align:center;
+    font-size:18px;
+
+}
+/* =========================
+   SERVICES SECTION
+========================= */
+
+#services{
+
+    background:var(--card);
+
+}
+
+
+.cards{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    margin-top:40px;
+
+}
+
+
+
+.card{
+
+    background:var(--bg);
+    padding:40px 25px;
+    text-align:center;
+    border-radius:20px;
+    box-shadow:var(--shadow);
+    transition:.4s;
+
+}
+
+
+
+.card:hover{
+
+    transform:translateY(-15px);
+    background: #191970;
+
+}
+
+
+
+.card i{
+
+    font-size:45px;
+    color:var(--primary);
+    margin-bottom:20px;
+
+}
+
+
+
+.card h3{
+
+    font-size:24px;
+    margin-bottom:10px;
+
+}
+
+
+
+.card p{
+
+    opacity:.8;
+
+}
+
+
+
+/* =========================
+   PORTFOLIO
+========================= */
+
+
+.gallery{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+
+}
+
+
+
+.box{
+
+    height:250px;
+    border-radius:20px;
+    background:
+    linear-gradient(
+    135deg,
+    var(--primary),
+    var(--secondary)
+    );
+
+    position:relative;
+    overflow:hidden;
+    cursor:pointer;
+    transition:.4s;
+
+}
+
+
+
+.box::before{
+
+    content:"Project";
+    position:absolute;
+    width:100%;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:30px;
+    font-weight:700;
+    background:rgba(0,0,0,.4);
+    opacity:0;
+    transition:.4s;
+
+}
+
+
+
+.box:hover::before{
+
+    opacity:1;
+
+}
+
+
+
+.box:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+
+/* =========================
+   CONTACT FORM
+========================= */
+
+
+#contact{
+
+    background:var(--card);
+
+}
+
+
+
+form{
+
+    max-width:700px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+
+}
+
+
+
+form input,
+form textarea{
+
+    width:100%;
+    padding:15px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    background:var(--bg);
+    color:var(--text);
+    font-size:16px;
+    box-shadow:var(--shadow);
+
+}
+
+
+
+form textarea{
+
+    height:150px;
+    resize:none;
+
+}
+
+
+
+form button{
+
+    width:200px;
+    align-self:center;
+
+}
+
+
+
+/* =========================
+   FOOTER
+========================= */
+
+
+footer{
+
+    background:#020617;
+    color:white;
+    text-align:center;
+    padding:25px;
+
+}
+
+
+
+
+/* =========================
+   BACK TO TOP BUTTON
+========================= */
+
+
+#topBtn{
+
+    position:fixed;
+    right:30px;
+    bottom:30px;
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    background:var(--primary);
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    display:none;
+    z-index:100;
+
+}
+
+
+
+
+/* =========================
+   ANIMATION
+========================= */
+
+
+.hero-text{
+
+    animation:slideLeft 1s ease;
+
+}
+
+
+
+.hero-image{
+
+    animation:slideRight 1s ease;
+
+}
+
+
+
+@keyframes slideLeft{
+
+    from{
+
+        opacity:0;
+        transform:translateX(-80px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateX(0);
+
+    }
+
+}
+
+
+
+@keyframes slideRight{
+
+    from{
+
+        opacity:0;
+        transform:translateX(80px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateX(0);
+
+    }
+
+}
+
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+
+@media(max-width:900px){
+
+
+.nav-links{
+
+    position:absolute;
+    top:80px;
+    left:0;
+    width:100%;
+    background:var(--bg);
+    flex-direction:column;
+    text-align:center;
+    padding:30px;
+    display:none;
+
+}
+
+
+.nav-links.active{
+
+    display:flex;
+
+}
+
+
+
+.menu-btn{
+
+    display:block;
+
+}
+
+
+
+.hero{
+
+    flex-direction:column;
+    text-align:center;
+
+}
+
+
+
+.hero-text h1{
+
+    font-size:50px;
+
+}
+
+
+
+.hero-text h2{
+
+    font-size:25px;
+
+}
+
+
+
+.cards{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.gallery{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+}
+
+
+
+@media(max-width:500px){
+
+
+.logo{
+
+    font-size:22px;
+
+}
+
+
+.hero-text h1{
+
+    font-size:40px;
+
+}
+
+
+.section-title{
+
+    font-size:32px;
+
+}
+
+
+.hero-image img{
+
+    width:100%;
+
+}
+
+
+}
+/* =========================
+   PRODUCT SECTION
+========================= */
+
+#products{
+
+    background:var(--bg);
+
+}
+
+
+.search-box{
+
+    text-align:center;
+    margin:30px 0;
+
+}
+
+
+#searchInput{
+
+    width:60%;
+    padding:15px 20px;
+    border-radius:30px;
+    border:none;
+    outline:none;
+    background:var(--card);
+    color:var(--text);
+    font-size:16px;
+    box-shadow:var(--shadow);
+
+}
+
+
+
+.products-container{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+
+}
+
+
+
+.product-card{
+
+    background:var(--card);
+    padding:20px;
+    border-radius:20px;
+    text-align:center;
+    position:relative;
+    box-shadow:var(--shadow);
+    transition:.4s;
+
+}
+
+
+
+.product-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+
+.product-card img{
+
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:15px;
+
+}
+
+
+
+.product-card h3{
+
+    margin:15px 0;
+    font-size:22px;
+
+}
+
+
+
+.price{
+
+    font-size:25px;
+    font-weight:700;
+    color:var(--primary);
+
+}
+
+
+
+.rating{
+
+    margin:10px 0;
+    font-size:18px;
+
+}
+
+
+
+.add-cart{
+
+    margin-top:10px;
+
+}
+
+
+
+.wishlist{
+
+    position:absolute;
+    top:20px;
+    right:20px;
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    border:none;
+    background:white;
+    color:red;
+    cursor:pointer;
+    font-size:18px;
+
+}
+
+
+
+.wishlist:hover{
+
+    transform:scale(1.2);
+
+}
+
+
+
+
+/* =========================
+   CART DESIGN
+========================= */
+
+
+#cart{
+
+    background:var(--card);
+
+}
+
+
+
+#cartItems{
+
+    max-width:800px;
+    margin:auto;
+
+}
+
+
+
+.cart-item{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:var(--bg);
+    padding:20px;
+    margin:15px 0;
+    border-radius:15px;
+    box-shadow:var(--shadow);
+
+}
+
+
+
+.cart-item button{
+
+    border:none;
+    background:red;
+    color:white;
+    padding:8px 15px;
+    border-radius:10px;
+    cursor:pointer;
+
+}
+
+
+
+#total{
+
+    text-align:center;
+    margin-top:30px;
+    font-size:30px;
+    color:var(--primary);
+
+}
+
+
+
+/* =========================
+   RESPONSIVE PRODUCT
+========================= */
+
+
+@media(max-width:900px){
+
+
+.products-container{
+
+    grid-template-columns:1fr 1fr;
+
+}
+
+
+#searchInput{
+
+    width:90%;
+
+}
+
+
+}
+
+
+
+@media(max-width:600px){
+
+
+.products-container{
+
+    grid-template-columns:1fr;
+
+}
+
+
+.product-card img{
+
+    height:220px;
+
+}
+
+
+}
+/* =========================
+   LOGIN SYSTEM
+========================= */
+
+
+#login{
+
+background:var(--bg);
+
+}
+
+
+.auth-box{
+
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:30px;
+max-width:900px;
+margin:auto;
+
+}
+
+
+
+.form-box{
+
+background:var(--card);
+padding:30px;
+border-radius:20px;
+box-shadow:var(--shadow);
+
+}
+
+
+
+.form-box h3{
+
+text-align:center;
+margin-bottom:20px;
+font-size:25px;
+
+}
+
+
+
+.form-box input{
+
+width:100%;
+padding:15px;
+margin:10px 0;
+border:none;
+outline:none;
+border-radius:10px;
+background:var(--bg);
+color:var(--text);
+
+}
+
+
+
+.form-box button{
+
+margin-top:15px;
+
+}
+
+
+
+#userInfo{
+
+text-align:center;
+margin-top:30px;
+font-size:20px;
+
+}
+
+
+
+@media(max-width:700px){
+
+.auth-box{
+
+grid-template-columns:1fr;
+
+}
+
+}
+/* =========================
+   CHECKOUT
+========================= */
+
+
+#checkout{
+
+background:var(--card);
+
+}
+
+
+
+.checkout-box{
+
+max-width:1000px;
+margin:auto;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+
+}
+
+
+
+.billing,
+.order-summary{
+
+background:var(--bg);
+padding:30px;
+border-radius:20px;
+box-shadow:var(--shadow);
+
+}
+
+
+
+.billing input{
+
+width:100%;
+padding:15px;
+margin:10px 0;
+border:none;
+outline:none;
+border-radius:10px;
+background:var(--card);
+color:var(--text);
+
+}
+
+
+
+.order-summary h3{
+
+margin-bottom:20px;
+
+}
+
+
+
+#checkoutTotal{
+
+color:var(--primary);
+margin:20px 0;
+
+}
+
+
+
+#orderMessage{
+
+text-align:center;
+font-size:22px;
+margin-top:30px;
+
+}
+
+
+
+@media(max-width:700px){
+
+.checkout-box{
+
+grid-template-columns:1fr;
+
+}
+
+}
+/* =========================
+   DASHBOARD
+========================= */
+
+
+#dashboard{
+
+background:var(--bg);
+
+}
+
+
+
+.dashboard-box{
+
+max-width:1000px;
+margin:auto;
+display:grid;
+grid-template-columns:1fr 2fr;
+gap:30px;
+
+}
+
+
+
+.profile-card,
+.orders-card{
+
+background:var(--card);
+padding:30px;
+border-radius:20px;
+box-shadow:var(--shadow);
+
+}
+
+
+
+.profile-card h3,
+.orders-card h3{
+
+font-size:25px;
+margin-bottom:20px;
+color:var(--primary);
+
+}
+
+
+
+.order-box{
+
+background:var(--bg);
+padding:15px;
+border-radius:15px;
+margin-bottom:15px;
+
+}
+
+
+
+.order-box p{
+
+margin:8px 0;
+
+}
+
+
+
+@media(max-width:700px){
+
+.dashboard-box{
+
+grid-template-columns:1fr;
+
+}
+
+}
+/* =========================
+   SCROLL PROGRESS BAR
+========================= */
+
+
+#progressBar{
+
+    position:fixed;
+    top:0;
+    left:0;
+    height:5px;
+    width:0%;
+    background:linear-gradient(
+        90deg,
+        var(--primary),
+        var(--secondary)
+    );
+    z-index:9999;
+
+}
+
+
+
+/* =========================
+   HERO ANIMATED EFFECT
+========================= */
+
+
+.hero{
+
+    position:relative;
+    overflow:hidden;
+
+}
+
+
+
+.hero::before{
+
+    content:"";
+    position:absolute;
+    width:400px;
+    height:400px;
+    border-radius:50%;
+    background:linear-gradient(
+        45deg,
+        var(--primary),
+        var(--secondary)
+    );
+    opacity:.15;
+    top:100px;
+    right:100px;
+    animation:float 6s infinite alternate;
+
+}
+
+
+
+@keyframes float{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(-50px);
+
+    }
+
+}
+
+
+
+
+
+/* =========================
+   STATS SECTION
+========================= */
+
+
+#stats{
+
+    background:var(--card);
+
+}
+
+
+
+.stats-container{
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+    width:90%;
+    margin:auto;
+
+}
+
+
+
+.stat-box{
+
+    background:var(--bg);
+    padding:35px 20px;
+    text-align:center;
+    border-radius:20px;
+    box-shadow:var(--shadow);
+    transition:.4s;
+
+}
+
+
+
+.stat-box:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+
+.stat-box i{
+
+    font-size:40px;
+    color:var(--primary);
+    margin-bottom:15px;
+
+}
+
+
+
+.stat-box h2{
+
+    font-size:40px;
+    color:var(--secondary);
+
+}
+
+
+
+
+/* =========================
+   BRAND SECTION
+========================= */
+
+
+.brand-container{
+
+    display:flex;
+    justify-content:center;
+    gap:60px;
+    flex-wrap:wrap;
+    margin-top:40px;
+
+}
+
+
+
+.brand-container div{
+
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    background:var(--card);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    box-shadow:var(--shadow);
+    transition:.4s;
+
+}
+
+
+
+.brand-container i{
+
+    font-size:45px;
+    color:var(--primary);
+
+}
+
+
+
+.brand-container div:hover{
+
+    transform:scale(1.15);
+
+}
+
+
+
+
+/* =========================
+   PREMIUM BUTTON EFFECT
+========================= */
+
+
+.btn{
+
+    position:relative;
+    overflow:hidden;
+
+}
+
+
+
+.btn::before{
+
+    content:"";
+    position:absolute;
+    width:0;
+    height:100%;
+    left:0;
+    top:0;
+    background:rgba(255,255,255,.2);
+    transition:.4s;
+
+}
+
+
+
+.btn:hover::before{
+
+    width:100%;
+
+}
+
+
+
+
+/* =========================
+   RESPONSIVE STATS
+========================= */
+
+
+@media(max-width:900px){
+
+
+.stats-container{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+
+}
+
+
+
+@media(max-width:600px){
+
+
+.stats-container{
+
+    grid-template-columns:1fr;
+
+}
+
+
+.brand-container{
+
+    gap:25px;
+
+}
+
+
+}
+/* =========================
+   FOOTER PREMIUM DESIGN
+========================= */
+
+
+footer{
+
+    background:#020617;
+    padding:60px 20px;
+    color:white;
+    text-align:center;
+
+}
+
+
+
+.footer-content h2{
+
+    font-size:35px;
+    color:white;
+    margin-bottom:15px;
+
+}
+
+
+
+.footer-content p{
+
+    opacity:.8;
+    margin:10px 0;
+
+}
+
+
+
+.social-links{
+
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin:25px 0;
+
+}
+
+
+
+.social-links a{
+
+    width:45px;
+    height:45px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:50%;
+    background:white;
+    color:#020617;
+    font-size:22px;
+    transition:.4s;
+    text-decoration:none;
+
+}
+
+
+
+.social-links a:hover{
+
+    transform:translateY(-8px) rotate(360deg);
+    background:var(--primary);
+    color:white;
+
+}
+
+
+
+.copyright{
+
+    margin-top:30px;
+    font-size:14px;
+
+}
+
+
+
+
+
+/* =========================
+   SMOOTH SECTION EFFECT
+========================= */
+
+
+section{
+
+    animation:sectionShow .8s ease;
+
+}
+
+
+
+@keyframes sectionShow{
+
+
+from{
+
+    opacity:0;
+    transform:translateY(30px);
+
+}
+
+
+to{
+
+    opacity:1;
+    transform:translateY(0);
+
+}
+
+
+}
+
+
+
+
+
+/* =========================
+   INPUT FOCUS EFFECT
+========================= */
+
+
+input:focus,
+textarea:focus{
+
+    outline:2px solid var(--primary);
+
+}
+
+
+
+
+
+/* =========================
+   BUTTON CLICK EFFECT
+========================= */
+
+
+.btn:active{
+
+    transform:scale(.95);
+
+}
+
+
+
+
+
+/* =========================
+   MOBILE FINAL FIX
+========================= */
+
+
+@media(max-width:500px){
+
+
+.navbar{
+
+    width:95%;
+
+}
+
+
+.logo{
+
+    font-size:20px;
+
+}
+
+
+.nav-right{
+
+    gap:10px;
+
+}
+
+
+.hero{
+
+    padding-top:120px;
+
+}
+
+
+.hero-text p{
+
+    font-size:15px;
+
+}
+
+
+.card,
+.product-card,
+.form-box{
+
+    padding:20px;
+
+}
+
+
+footer{
+
+    padding:40px 15px;
+
+}
+
+
+}
+/* =========================
+   TESTIMONIAL SECTION
+========================= */
+
+
+#testimonial{
+
+    background:var(--card);
+
+}
+
+
+
+.testimonial-container{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    width:90%;
+    margin:auto;
+
+}
+
+
+
+.testimonial-card{
+
+    background:var(--bg);
+    padding:30px;
+    text-align:center;
+    border-radius:20px;
+    box-shadow:var(--shadow);
+    transition:.4s;
+
+}
+
+
+
+.testimonial-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+
+
+.testimonial-card img{
+
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    margin-bottom:15px;
+
+}
+
+
+
+.testimonial-card h3{
+
+    margin-bottom:10px;
+
+}
+
+
+
+.testimonial-card p{
+
+    line-height:1.6;
+    margin-bottom:15px;
+
+}
+
+
+
+
+
+/* =========================
+   FAQ SECTION
+========================= */
+
+
+.faq-box{
+
+    max-width:800px;
+    margin:auto;
+
+}
+
+
+
+.faq-item{
+
+    background:var(--card);
+    margin:15px 0;
+    padding:20px;
+    border-radius:15px;
+    cursor:pointer;
+    box-shadow:var(--shadow);
+
+}
+
+
+
+.faq-item h3{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    font-size:18px;
+
+}
+
+
+
+.faq-item p{
+
+    max-height:0;
+    overflow:hidden;
+    opacity:0;
+    transition:.4s;
+    margin-top:0;
+
+}
+
+
+
+.faq-item.active p{
+
+    max-height:100px;
+    opacity:1;
+    margin-top:15px;
+
+}
+
+
+
+.faq-item span{
+
+    font-size:25px;
+    color:var(--primary);
+
+}
+
+
+
+
+/* =========================
+   TOAST NOTIFICATION
+========================= */
+
+
+#toast{
+
+    position:fixed;
+    right:30px;
+    bottom:30px;
+    background:var(--primary);
+    color:white;
+    padding:15px 25px;
+    border-radius:30px;
+    transform:translateX(200%);
+    transition:.4s;
+    z-index:9999;
+
+}
+
+
+
+#toast.show{
+
+    transform:translateX(0);
+
+}
+
+
+
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+
+@media(max-width:900px){
+
+
+.testimonial-container{
+
+    grid-template-columns:1fr;
+
+}
+
+
+}
